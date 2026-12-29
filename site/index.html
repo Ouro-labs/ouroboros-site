@@ -53,6 +53,12 @@
 .cards a span{font-size:14px;color:var(--muted)}
 @media(max-width:720px){.demos{grid-template-columns:1fr}.hero{padding:40px 26px 36px}}
 @media(max-width:640px){.cards{grid-template-columns:1fr}}
+.sponsor-contact{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px}
+.sponsor-contact p{font-size:15px;color:var(--muted);margin:0 0 12px}
+.sponsor-contact a{color:var(--accent);text-underline-offset:4px;overflow-wrap:anywhere}
+.sponsor-contact small{display:block;margin-top:12px;color:var(--muted)}
+@media(max-width:720px){.demos{grid-template-columns:1fr}.hero{padding:40px 26px 36px}}
+@media(max-width:640px){.cards{grid-template-columns:1fr}}
 .support-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px}
 .support-options>div{display:flex;flex-direction:column;align-items:flex-start;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
 .support-options h3{font-size:17px;margin:0}
@@ -119,10 +125,11 @@ claude plugin install ouroboros@ouroboros</code></pre>
 <a href="https://github.com/Q00/ouroboros"><strong>GitHub</strong><span>Source, official docs, CLI Reference, issues.</span></a>
 </div>
 <section aria-labelledby="sponsorship">
-<h2 id="sponsorship">Support Ouroboros</h2>
-<div class="support-options">
-<div><h3>Community support</h3><p>Help fund maintenance, runtime integrations and in-depth guides.</p><a href="https://github.com/sponsors/Q00">Sponsor on GitHub →</a></div>
-<div><h3>Company sponsorship</h3><p>Ask about a linked logo in the README or on both the README and this site. Please keep private details out of public posts.</p><a href="https://github.com/Q00/ouroboros/discussions/categories/general">Ask in GitHub Discussions →</a></div>
+<h2 id="sponsorship">Sponsor Ouroboros</h2>
+<div class="sponsor-contact">
+<p>Help fund maintenance and new runtime integrations. For company sponsorships, logo placement or in-kind support, contact the Ouroboros team.</p>
+<strong><a href="mailto:partner@ourolabs.ai">partner@ourolabs.ai</a></strong>
+<small>For public questions, use <a href="https://github.com/Q00/ouroboros/discussions/categories/general">GitHub Discussions</a>.</small>
 </div>
 </section>
 </div>
