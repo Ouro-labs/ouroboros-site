@@ -54,6 +54,10 @@
 @media(max-width:800px){.top-inner{height:auto;min-height:64px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}.top nav{width:100%;margin-left:0;flex-wrap:wrap;gap:8px 12px}.top nav a[data-aux]{display:inline}.top nav a,.top nav button{white-space:nowrap}}
 @media(max-width:720px){.demos{grid-template-columns:1fr}.hero{padding:40px 26px 36px}}
 @media(max-width:640px){.cards{grid-template-columns:1fr}}
+.sponsor-contact{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px}
+.sponsor-contact p{font-size:15px;color:var(--muted);margin:0 0 12px}
+.sponsor-contact a{color:var(--accent);text-underline-offset:4px;overflow-wrap:anywhere}
+.sponsor-contact small{display:block;margin-top:12px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -113,7 +117,7 @@
 <pre><code>claude plugin marketplace add Q00/ouroboros
 claude plugin install ouroboros@ouroboros</code></pre>
 </div>
-<p class="foot-note">Requires Claude Code and uv on the host. See the current <a href="https://github.com/Q00/ouroboros/blob/main/docs/getting-started.md">installation instructions</a> for prerequisites and other environments, including the standalone CLI. The <a href="/learn/en/install/">site install chapter</a> covers the guide’s earlier version.</p>
+<p class="foot-note">Requires Claude Code and uv (for uvx) on the host. See the current <a href="https://github.com/Q00/ouroboros/blob/main/docs/getting-started.md">installation instructions</a> for prerequisites and other environments, including the standalone CLI. The <a href="/learn/en/install/">site install chapter</a> covers the guide’s earlier version.</p>
 
 <h2 id="how">How it works</h2>
 <figure class="diagram"><img src="/assets/learn/diagrams/what-io.png" alt="Diagram: an idea passes through Ouroboros, which produces a Seed and records, while the runtime produces code and tests" width="1536" height="1024"><figcaption>The input is an idea. Ouroboros manages the work. The runtime writes the code. The output is code plus records.</figcaption></figure>
@@ -136,6 +140,14 @@ claude plugin install ouroboros@ouroboros</code></pre>
 <a href="/llms.txt"><strong>AI documentation index</strong><span>Guide and product documentation links for AI tools.</span></a>
 <a href="https://github.com/Q00/ouroboros"><strong>GitHub</strong><span>Source, official docs, CLI Reference, issues.</span></a>
 </div>
+<section aria-labelledby="sponsorship">
+<h2 id="sponsorship">Sponsor Ouroboros</h2>
+<div class="sponsor-contact">
+<p>Help fund maintenance and new runtime integrations. For company sponsorships, logo placement or in-kind support, contact the Ouroboros team.</p>
+<strong><a href="mailto:sanggyu.lee@ourolabs.ai">sanggyu.lee@ourolabs.ai</a></strong>
+<small>For public questions, use <a href="https://github.com/Q00/ouroboros/discussions/categories/general">GitHub Discussions</a>.</small>
+</div>
+</section>
 </div>
 </main>
 <footer class="footer">

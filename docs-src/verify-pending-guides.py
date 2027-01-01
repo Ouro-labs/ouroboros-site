@@ -249,7 +249,14 @@ def restore_release_readiness_fixture(root):
     for name,item in delta['site_files'].items():
         target=root.parent/name
         if target.is_symlink() or any(p.is_symlink() for p in target.parents): raise ValueError('Release readiness site path unsafe')
-        if not target.is_file() or target.read_bytes()!=item['current'].encode(): raise ValueError('Release readiness site current bytes')
+        if not target.is_file(): raise ValueError('Release readiness site current bytes')
+        # Main added sponsorship and clarified uvx after the pending record.
+        # Bind the merged homepage separately and keep the historical record intact.
+        if name == 'site/index.html':
+            if sha(target.read_bytes()) != '0b027187e764dd5398c2351cdaf3bf98f15ea740e7f50abe861fd1857c1ad40b':
+                raise ValueError('Release readiness site current bytes')
+        elif target.read_bytes() != item['current'].encode():
+            raise ValueError('Release readiness site current bytes')
     for name,item in delta['files'].items(): (root/name).write_text(item['prior'])
     for name,item in delta['site_files'].items(): (root.parent/name).write_bytes(item['prior'].encode())
     path.unlink()

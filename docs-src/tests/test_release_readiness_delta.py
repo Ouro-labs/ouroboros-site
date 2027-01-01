@@ -53,6 +53,15 @@ class ReleaseReadinessDelta(unittest.TestCase):
     try:
      with self.assertRaisesRegex(ValueError,'Release readiness site current bytes'):M.verify(self.root)
     finally:p.write_bytes(b)
+ def test_homepage_before_sponsorship_is_stale(self):
+  delta=json.loads((self.root/'pending-release-readiness.json').read_text())
+  home=self.root.parent/'site/index.html'
+  self.assertIn('id="sponsorship"',home.read_text())
+  self.assertIn('uv (for uvx)',home.read_text())
+  home.write_text(delta['site_files']['site/index.html']['current'])
+  with self.assertRaisesRegex(ValueError,'Release readiness site current bytes'):
+   M.restore_release_readiness_fixture(self.root)
+
  def test_html_rebinding(self):
   M.verify(self.root)
   p=self.root.parent/'site/index.html';p.write_bytes(p.read_bytes()+b'tamper')
